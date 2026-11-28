@@ -1,0 +1,398 @@
+Study_ID,Unique_ID,Grassland_Type,Nutrient_Combination,Metric_Type,Outcome,Outcome_Class,Unit,Treatment_Mean,Treatment_SD,Treatment_n,Control_Mean,Control_SD,Control_n
+Yang_2026,Yang_2026_001,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,19.28,4.28,9,10.64,1.82,9
+Yang_2026,Yang_2026_002,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,28.72,2.95,9,10.64,1.82,9
+Yang_2026,Yang_2026_003,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,40.98,6.83,9,10.64,1.82,9
+Yang_2026,Yang_2026_004,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,102.4,3.28,9,116.45,11.87,9
+Yang_2026,Yang_2026_005,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,107.02,4.12,9,116.45,11.87,9
+Yang_2026,Yang_2026_006,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,157.81,20.27,9,116.45,11.87,9
+Yang_2026,Yang_2026_007,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,4200,200,9,4500,200,9
+Yang_2026,Yang_2026_008,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,4200,100,9,4500,200,9
+Yang_2026,Yang_2026_009,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,4900,200,9,4500,200,9
+Yang_2026,Yang_2026_010,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,5.91,0.04,9,6.11,0.03,9
+Yang_2026,Yang_2026_011,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,5.64,0.07,9,6.11,0.03,9
+Yang_2026,Yang_2026_012,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,5.01,0.06,9,6.11,0.03,9
+Yang_2026,Yang_2026_022,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,45870,2870,9,51190,1610,9
+Yang_2026,Yang_2026_023,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,39600,1540,9,51190,1610,9
+Yang_2026,Yang_2026_024,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,53640,3930,9,51190,1610,9
+Dai_2025,Dai_2025_001,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,8.11,0.03,3,8.12,0.03,3
+Dai_2025,Dai_2025_002,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,8.105,0.03,3,8.12,0.03,3
+Dai_2025,Dai_2025_003,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,8.1,0.05,3,8.12,0.03,3
+Dai_2025,Dai_2025_004,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,8.09,0.04,3,8.12,0.03,3
+Dai_2025,Dai_2025_005,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,8.1,0.04,3,8.12,0.03,3
+Dai_2025,Dai_2025_006,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,8.11,0.03,3,8.12,0.03,3
+Dai_2025,Dai_2025_019,Alpine meadow,NA,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3120,260,3,2700,140,3
+Dai_2025,Dai_2025_020,Alpine meadow,NA,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3220,310,3,2700,140,3
+Dai_2025,Dai_2025_021,Alpine meadow,NA,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,2730,120,3,2700,140,3
+Dai_2025,Dai_2025_022,Alpine meadow,NA,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,2870,90,3,2700,140,3
+Dai_2025,Dai_2025_023,Alpine meadow,NA,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,2820,100,3,2700,140,3
+Dai_2025,Dai_2025_024,Alpine meadow,NA,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3080,70,3,2700,140,3
+Dai_2025,Dai_2025_031,Alpine meadow,NA,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,151,6.93,3,149,10.39,3
+Dai_2025,Dai_2025_032,Alpine meadow,NA,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,162,8.66,3,149,10.39,3
+Dai_2025,Dai_2025_033,Alpine meadow,NA,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,171,8.66,3,149,10.39,3
+Dai_2025,Dai_2025_034,Alpine meadow,NA,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,182,8.66,3,149,10.39,3
+Dai_2025,Dai_2025_035,Alpine meadow,NA,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,182,6.93,3,149,10.39,3
+Dai_2025,Dai_2025_036,Alpine meadow,NA,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,183,8.66,3,149,10.39,3
+Dai_2025,Dai_2025_043,Alpine meadow,NA,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,240,34.64,3,165,34.64,3
+Dai_2025,Dai_2025_044,Alpine meadow,NA,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,255,38.11,3,165,34.64,3
+Dai_2025,Dai_2025_045,Alpine meadow,NA,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,370,34.64,3,165,34.64,3
+Dai_2025,Dai_2025_046,Alpine meadow,NA,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,475,43.3,3,165,34.64,3
+Dai_2025,Dai_2025_047,Alpine meadow,NA,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,305,43.3,3,165,34.64,3
+Dai_2025,Dai_2025_048,Alpine meadow,NA,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,245,34.64,3,165,34.64,3
+Chen_2019,Chen_2019_001,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,7.4,0.0671,5,7.5,0.0671,5
+Chen_2019,Chen_2019_002,Alpine meadow,P,Index,Soil pH,Soil pH,pH units,7.6,0.0671,5,7.5,0.0671,5
+Chen_2019,Chen_2019_003,Alpine meadow,NP,Index,Soil pH,Soil pH,pH units,7.4,0.0671,5,7.5,0.0671,5
+Chen_2019,Chen_2019_004,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,7,0.0671,5,7.2,0.0894,5
+Chen_2019,Chen_2019_005,Alpine meadow,P,Index,Soil pH,Soil pH,pH units,7.15,0.0671,5,7.2,0.0894,5
+Chen_2019,Chen_2019_006,Alpine meadow,NP,Index,Soil pH,Soil pH,pH units,7,0.0671,5,7.2,0.0894,5
+Chen_2019,Chen_2019_007,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,7.85,0.0671,5,7.9,0.0671,5
+Chen_2019,Chen_2019_008,Alpine meadow,P,Index,Soil pH,Soil pH,pH units,7.85,0.0671,5,7.9,0.0671,5
+Chen_2019,Chen_2019_009,Alpine meadow,NP,Index,Soil pH,Soil pH,pH units,7.87,0.0671,5,7.9,0.0671,5
+Chen_2019,Chen_2019_010,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,65000,6708.2,5,68000,6708.2,5
+Chen_2019,Chen_2019_011,Alpine meadow,P,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,60000,6708.2,5,68000,6708.2,5
+Chen_2019,Chen_2019_012,Alpine meadow,NP,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,64000,6708.2,5,68000,6708.2,5
+Chen_2019,Chen_2019_013,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,48000,6708.2,5,45000,6708.2,5
+Chen_2019,Chen_2019_014,Alpine meadow,P,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,42000,6708.2,5,45000,6708.2,5
+Chen_2019,Chen_2019_015,Alpine meadow,NP,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,44000,8944.3,5,45000,6708.2,5
+Chen_2019,Chen_2019_016,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,10000,2236.1,5,11000,2236.1,5
+Chen_2019,Chen_2019_017,Alpine meadow,P,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,11000,2236.1,5,11000,2236.1,5
+Chen_2019,Chen_2019_018,Alpine meadow,NP,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,11000,2236.1,5,11000,2236.1,5
+Chen_2019,Chen_2019_019,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,6200,670.8,5,5600,670.8,5
+Chen_2019,Chen_2019_020,Alpine meadow,P,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,5600,670.8,5,5600,670.8,5
+Chen_2019,Chen_2019_021,Alpine meadow,NP,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,6100,1118,5,5600,670.8,5
+Chen_2019,Chen_2019_022,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,5200,447.2,5,4300,670.8,5
+Chen_2019,Chen_2019_023,Alpine meadow,P,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,4300,223.6,5,4300,670.8,5
+Chen_2019,Chen_2019_024,Alpine meadow,NP,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,4500,670.8,5,4300,670.8,5
+Chen_2019,Chen_2019_025,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,1300,223.6,5,1400,223.6,5
+Chen_2019,Chen_2019_026,Alpine meadow,P,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,1400,223.6,5,1400,223.6,5
+Chen_2019,Chen_2019_027,Alpine meadow,NP,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,1350,223.6,5,1400,223.6,5
+Chen_2019,Chen_2019_037,Alpine meadow,N,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,90,8.9443,5,96,11.1803,5
+Chen_2019,Chen_2019_038,Alpine meadow,P,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,93,8.9443,5,96,11.1803,5
+Chen_2019,Chen_2019_040,Alpine meadow,N,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,70,8.9443,5,76,11.1803,5
+Chen_2019,Chen_2019_041,Alpine meadow,P,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,86,15.6525,5,76,11.1803,5
+Chen_2019,Chen_2019_042,Alpine meadow,NP,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,76,11.1803,5,76,11.1803,5
+Chen_2019,Chen_2019_043,Alpine meadow,N,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,35,4.4721,5,36,4.4721,5
+Chen_2019,Chen_2019_044,Alpine meadow,P,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,39,6.7082,5,36,4.4721,5
+Chen_2019,Chen_2019_045,Alpine meadow,NP,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,33,4.4721,5,36,4.4721,5
+Chen_2019,Chen_2019_046,Alpine meadow,N,Biomass,Actinomycete PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,9.8,1.3416,5,10.2,1.5652,5
+Chen_2019,Chen_2019_047,Alpine meadow,P,Biomass,Actinomycete PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,10.5,1.7889,5,10.2,1.5652,5
+Chen_2019,Chen_2019_048,Alpine meadow,NP,Biomass,Actinomycete PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,11.2,1.7889,5,10.2,1.5652,5
+Chen_2019,Chen_2019_049,Alpine meadow,N,Biomass,Actinomycete PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,11,1.5652,5,11.5,1.7889,5
+Chen_2019,Chen_2019_050,Alpine meadow,P,Biomass,Actinomycete PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,13,2.2361,5,11.5,1.7889,5
+Chen_2019,Chen_2019_051,Alpine meadow,NP,Biomass,Actinomycete PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,12,1.7889,5,11.5,1.7889,5
+Chen_2019,Chen_2019_052,Alpine meadow,N,Biomass,Actinomycete PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,5,0.6708,5,5.5,0.8944,5
+Chen_2019,Chen_2019_053,Alpine meadow,P,Biomass,Actinomycete PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,5.5,0.8944,5,5.5,0.8944,5
+Chen_2019,Chen_2019_054,Alpine meadow,NP,Biomass,Actinomycete PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,4.8,0.6708,5,5.5,0.8944,5
+Chen_2019,Chen_2019_055,Alpine meadow,N,Biomass,Bacterial PLFA biomass,Microbial biomass,nmol PLFA g^-1 dry soil,74,8.9443,5,80,11.1803,5
+Chen_2019,Chen_2019_056,Alpine meadow,P,Biomass,Bacterial PLFA biomass,Microbial biomass,nmol PLFA g^-1 dry soil,76,8.9443,5,80,11.1803,5
+Chen_2019,Chen_2019_057,Alpine meadow,NP,Biomass,Bacterial PLFA biomass,Microbial biomass,nmol PLFA g^-1 dry soil,84,11.1803,5,80,11.1803,5
+Chen_2019,Chen_2019_058,Alpine meadow,N,Biomass,Bacterial PLFA biomass,Microbial biomass,nmol PLFA g^-1 dry soil,57,8.9443,5,62,8.9443,5
+Chen_2019,Chen_2019_059,Alpine meadow,P,Biomass,Bacterial PLFA biomass,Microbial biomass,nmol PLFA g^-1 dry soil,68,11.1803,5,62,8.9443,5
+Chen_2019,Chen_2019_060,Alpine meadow,NP,Biomass,Bacterial PLFA biomass,Microbial biomass,nmol PLFA g^-1 dry soil,61,8.9443,5,62,8.9443,5
+Chen_2019,Chen_2019_061,Alpine meadow,N,Biomass,Bacterial PLFA biomass,Microbial biomass,nmol PLFA g^-1 dry soil,27,4.4721,5,28,4.4721,5
+Chen_2019,Chen_2019_062,Alpine meadow,P,Biomass,Bacterial PLFA biomass,Microbial biomass,nmol PLFA g^-1 dry soil,31,6.7082,5,28,4.4721,5
+Chen_2019,Chen_2019_063,Alpine meadow,NP,Biomass,Bacterial PLFA biomass,Microbial biomass,nmol PLFA g^-1 dry soil,26,4.4721,5,28,4.4721,5
+Chen_2019,Chen_2019_064,Alpine meadow,N,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,5.6,0.8944,5,6.4,1.118,5
+Chen_2019,Chen_2019_065,Alpine meadow,P,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,5.7,0.8944,5,6.4,1.118,5
+Chen_2019,Chen_2019_066,Alpine meadow,NP,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,5.9,0.8944,5,6.4,1.118,5
+Chen_2019,Chen_2019_067,Alpine meadow,N,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,3.5,1.118,5,4.2,1.118,5
+Chen_2019,Chen_2019_068,Alpine meadow,P,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,5.3,1.3416,5,4.2,1.118,5
+Chen_2019,Chen_2019_069,Alpine meadow,NP,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,4,1.118,5,4.2,1.118,5
+Chen_2019,Chen_2019_070,Alpine meadow,N,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,2,0.4472,5,2.2,0.4472,5
+Chen_2019,Chen_2019_071,Alpine meadow,P,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,2.3,0.4472,5,2.2,0.4472,5
+Chen_2019,Chen_2019_072,Alpine meadow,NP,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,1.8,0.4472,5,2.2,0.4472,5
+Chen_2019,Chen_2019_073,Alpine meadow,N,Biomass,AMF PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,3.5,0.4472,5,3.9,0.4472,5
+Chen_2019,Chen_2019_074,Alpine meadow,P,Biomass,AMF PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,3.6,0.4472,5,3.9,0.4472,5
+Chen_2019,Chen_2019_075,Alpine meadow,NP,Biomass,AMF PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,3.4,0.4472,5,3.9,0.4472,5
+Chen_2019,Chen_2019_076,Alpine meadow,N,Biomass,AMF PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,2,0.4472,5,2.3,0.6708,5
+Chen_2019,Chen_2019_077,Alpine meadow,P,Biomass,AMF PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,3.1,0.6708,5,2.3,0.6708,5
+Chen_2019,Chen_2019_078,Alpine meadow,NP,Biomass,AMF PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,2.2,0.6708,5,2.3,0.6708,5
+Chen_2019,Chen_2019_079,Alpine meadow,N,Biomass,AMF PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,1.2,0.2236,5,1.3,0.2236,5
+Chen_2019,Chen_2019_080,Alpine meadow,P,Biomass,AMF PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,1.3,0.2236,5,1.3,0.2236,5
+Chen_2019,Chen_2019_081,Alpine meadow,NP,Biomass,AMF PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,1.05,0.2236,5,1.3,0.2236,5
+Zhou_2023,Zhou_2023_001,Alpine meadow,NA,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,48,17.3205,3,42,5.1962,3
+Zhou_2023,Zhou_2023_002,Alpine meadow,NA,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,46,8.6603,3,46,6.9282,3
+Zhou_2023,Zhou_2023_003,Alpine meadow,NA,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,66,20.7846,3,46,6.9282,3
+Zhou_2023,Zhou_2023_004,Alpine meadow,NA,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,48,10.3923,3,45,5.1962,3
+Zhou_2023,Zhou_2023_005,Alpine meadow,NA,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,36,5.1962,3,53,6.9282,3
+Zhou_2023,Zhou_2023_006,Alpine meadow,NA,Biomass,Actinomycete PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,5.8,1.3856,3,5.1,0.6928,3
+Zhou_2023,Zhou_2023_007,Alpine meadow,NA,Biomass,Actinomycete PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,5.7,0.6928,3,5,0.5196,3
+Zhou_2023,Zhou_2023_008,Alpine meadow,NA,Biomass,Actinomycete PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,7.1,1.3856,3,5.4,0.6928,3
+Zhou_2023,Zhou_2023_009,Alpine meadow,NA,Biomass,Actinomycete PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,5.8,1.3856,3,5.7,0.6928,3
+Zhou_2023,Zhou_2023_010,Alpine meadow,NA,Biomass,Actinomycete PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,4.4,0.6928,3,6.2,0.866,3
+Zhou_2023,Zhou_2023_011,Alpine meadow,NA,Biomass,AMF PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,2.3,1.0392,3,1.8,0.3464,3
+Zhou_2023,Zhou_2023_012,Alpine meadow,NA,Biomass,AMF PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,1.9,0.5196,3,2,0.3464,3
+Zhou_2023,Zhou_2023_013,Alpine meadow,NA,Biomass,AMF PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,2.8,1.2124,3,2.1,0.5196,3
+Zhou_2023,Zhou_2023_014,Alpine meadow,NA,Biomass,AMF PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,2.2,0.6928,3,2.1,0.5196,3
+Zhou_2023,Zhou_2023_015,Alpine meadow,NA,Biomass,AMF PLFA,Microbial biomass,nmol PLFA g^-1 dry soil,1.8,0.5196,3,2.5,0.5196,3
+Zhou_2023,Zhou_2023_016,Alpine meadow,NA,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,6.2,2.0785,3,5.1,0.6928,3
+Zhou_2023,Zhou_2023_017,Alpine meadow,NA,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,5.8,1.0392,3,5.5,0.866,3
+Zhou_2023,Zhou_2023_018,Alpine meadow,NA,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,6.8,1.3856,3,5.8,0.866,3
+Zhou_2023,Zhou_2023_019,Alpine meadow,NA,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,6.2,1.2124,3,5.6,0.6928,3
+Zhou_2023,Zhou_2023_020,Alpine meadow,NA,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,4.8,0.866,3,6.7,0.866,3
+Zhou_2023,Zhou_2023_021,Alpine meadow,NA,Biomass,Bacterial PLFA biomass,Microbial biomass,nmol PLFA g^-1 dry soil,34,8.6603,3,31,3.4641,3
+Zhou_2023,Zhou_2023_022,Alpine meadow,NA,Biomass,Bacterial PLFA biomass,Microbial biomass,nmol PLFA g^-1 dry soil,32,5.1962,3,34,6.9282,3
+Zhou_2023,Zhou_2023_023,Alpine meadow,NA,Biomass,Bacterial PLFA biomass,Microbial biomass,nmol PLFA g^-1 dry soil,50,17.3205,3,33,5.1962,3
+Zhou_2023,Zhou_2023_024,Alpine meadow,NA,Biomass,Bacterial PLFA biomass,Microbial biomass,nmol PLFA g^-1 dry soil,33,8.6603,3,32,5.1962,3
+Zhou_2023,Zhou_2023_025,Alpine meadow,NA,Biomass,Bacterial PLFA biomass,Microbial biomass,nmol PLFA g^-1 dry soil,25,5.1962,3,37,5.1962,3
+Du_2022,Du_2022_001,Alpine meadow,N,Biomass,Shoot biomass,Plant biomass,g dry mass m^-2,615,60,4,520,50,4
+Du_2022,Du_2022_002,Alpine meadow,P,Biomass,Shoot biomass,Plant biomass,g dry mass m^-2,545,70,4,520,50,4
+Du_2022,Du_2022_003,Alpine meadow,NP,Biomass,Shoot biomass,Plant biomass,g dry mass m^-2,690,40,4,520,50,4
+Du_2022,Du_2022_005,Alpine meadow,P,Biomass,Root biomass,Plant biomass,g dry mass m^-2,920,140,4,1120,60,4
+Li_2014,Li_2014_001,Alpine meadow,N,Biomass,Community aboveground biomass,Plant biomass,g dry mass m^-2,350,43.3013,3,275,34.641,3
+Li_2014,Li_2014_002,Alpine meadow,N,Biomass,Community aboveground biomass,Plant biomass,g dry mass m^-2,445,95.2628,3,275,34.641,3
+Li_2014,Li_2014_003,Alpine meadow,N,Biomass,Community aboveground biomass,Plant biomass,g dry mass m^-2,580,77.9423,3,275,34.641,3
+Li_2014,Li_2014_004,Alpine meadow,P,Biomass,Community aboveground biomass,Plant biomass,g dry mass m^-2,330,95.2628,3,275,34.641,3
+Li_2014,Li_2014_005,Alpine meadow,P,Biomass,Community aboveground biomass,Plant biomass,g dry mass m^-2,345,77.9423,3,275,34.641,3
+Li_2014,Li_2014_006,Alpine meadow,P,Biomass,Community aboveground biomass,Plant biomass,g dry mass m^-2,255,34.641,3,275,34.641,3
+Li_2014,Li_2014_007,Alpine meadow,NP,Biomass,Community aboveground biomass,Plant biomass,g dry mass m^-2,420,95.2628,3,275,34.641,3
+Li_2014,Li_2014_008,Alpine meadow,NP,Biomass,Community aboveground biomass,Plant biomass,g dry mass m^-2,555,43.3013,3,275,34.641,3
+Li_2014,Li_2014_009,Alpine meadow,NP,Biomass,Community aboveground biomass,Plant biomass,g dry mass m^-2,575,34.641,3,275,34.641,3
+Li_2014,Li_2014_010,Alpine meadow,N,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,215,60.6218,3,110,20.7846,3
+Li_2014,Li_2014_011,Alpine meadow,N,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,310,112.5833,3,110,20.7846,3
+Li_2014,Li_2014_012,Alpine meadow,N,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,470,103.923,3,110,20.7846,3
+Li_2014,Li_2014_013,Alpine meadow,P,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,220,77.9423,3,110,20.7846,3
+Li_2014,Li_2014_014,Alpine meadow,P,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,205,60.6218,3,110,20.7846,3
+Li_2014,Li_2014_015,Alpine meadow,P,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,170,31.1769,3,110,20.7846,3
+Li_2014,Li_2014_016,Alpine meadow,NP,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,250,77.9423,3,110,20.7846,3
+Li_2014,Li_2014_017,Alpine meadow,NP,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,420,77.9423,3,110,20.7846,3
+Li_2014,Li_2014_018,Alpine meadow,NP,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,510,43.3013,3,110,20.7846,3
+Li_2014,Li_2014_028,Alpine meadow,N,Biomass,Forb aboveground biomass,Plant biomass,g dry mass m^-2,123,39.8372,3,140,20.7846,3
+Li_2014,Li_2014_029,Alpine meadow,N,Biomass,Forb aboveground biomass,Plant biomass,g dry mass m^-2,118,43.3013,3,140,20.7846,3
+Li_2014,Li_2014_032,Alpine meadow,P,Biomass,Forb aboveground biomass,Plant biomass,g dry mass m^-2,123,12.1244,3,140,20.7846,3
+Li_2014,Li_2014_034,Alpine meadow,NP,Biomass,Forb aboveground biomass,Plant biomass,g dry mass m^-2,151,25.9808,3,140,20.7846,3
+Li_2014,Li_2014_035,Alpine meadow,NP,Biomass,Forb aboveground biomass,Plant biomass,g dry mass m^-2,122,24.2487,3,140,20.7846,3
+Li_2014,Li_2014_145,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,31300,2424.9,3,31500,3464.1,3
+Li_2014,Li_2014_146,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,33000,2598.1,3,31500,3464.1,3
+Li_2014,Li_2014_147,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,31500,1732.1,3,31500,3464.1,3
+Li_2014,Li_2014_148,Alpine meadow,P,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,29000,3464.1,3,31500,3464.1,3
+Li_2014,Li_2014_149,Alpine meadow,P,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,32700,3810.5,3,31500,3464.1,3
+Li_2014,Li_2014_150,Alpine meadow,P,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,27000,2078.5,3,31500,3464.1,3
+Li_2014,Li_2014_151,Alpine meadow,NP,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,33300,2078.5,3,31500,3464.1,3
+Li_2014,Li_2014_152,Alpine meadow,NP,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,31000,2944.5,3,31500,3464.1,3
+Li_2014,Li_2014_153,Alpine meadow,NP,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,34500,3117.7,3,31500,3464.1,3
+Li_2014,Li_2014_154,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,22000,1732.1,3,28000,2598.1,3
+Li_2014,Li_2014_155,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,27000,2078.5,3,28000,2598.1,3
+Li_2014,Li_2014_156,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,22000,2598.1,3,28000,2598.1,3
+Li_2014,Li_2014_157,Alpine meadow,P,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,20000,1385.6,3,28000,2598.1,3
+Li_2014,Li_2014_158,Alpine meadow,P,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,27500,3464.1,3,28000,2598.1,3
+Li_2014,Li_2014_159,Alpine meadow,P,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,25700,1732.1,3,28000,2598.1,3
+Li_2014,Li_2014_160,Alpine meadow,NP,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,26000,2598.1,3,28000,2598.1,3
+Li_2014,Li_2014_161,Alpine meadow,NP,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,26500,3464.1,3,28000,2598.1,3
+Li_2014,Li_2014_162,Alpine meadow,NP,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,30000,1732.1,3,28000,2598.1,3
+Lin_2022,Lin_2022_001,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,7.8,0.1,4,8.1,0.1,4
+Lin_2022,Lin_2022_002,Alpine meadow,P,Index,Soil pH,Soil pH,pH units,8,0.1,4,8.1,0.1,4
+Lin_2022,Lin_2022_003,Alpine meadow,NP,Index,Soil pH,Soil pH,pH units,7.6,0.1,4,8.1,0.1,4
+Lin_2022,Lin_2022_004,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,17.5,2.4,4,13.5,1.6,4
+Lin_2022,Lin_2022_005,Alpine meadow,P,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,10.8,0.8,4,13.5,1.6,4
+Lin_2022,Lin_2022_006,Alpine meadow,NP,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,18.8,1.4,4,13.5,1.6,4
+Lin_2022,Lin_2022_007,Alpine meadow,N,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,34,1.6,4,26.5,1.6,4
+Lin_2022,Lin_2022_008,Alpine meadow,P,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,25,1.2,4,26.5,1.6,4
+Lin_2022,Lin_2022_009,Alpine meadow,NP,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,32.5,1.6,4,26.5,1.6,4
+Xuemei_2024,Xuemei_2024_001,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,32400,1600,4,31800,600,4
+Xuemei_2024,Xuemei_2024_002,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,38500,1600,4,31800,600,4
+Xuemei_2024,Xuemei_2024_003,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,34500,1400,4,36500,1600,4
+Xuemei_2024,Xuemei_2024_004,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,37000,1600,4,36500,1600,4
+Xuemei_2024,Xuemei_2024_005,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,28200,1600,4,34000,1400,4
+Xuemei_2024,Xuemei_2024_006,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,31000,800,4,34000,1400,4
+Xuemei_2024,Xuemei_2024_007,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,30200,1400,4,29800,1000,4
+Xuemei_2024,Xuemei_2024_008,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,33400,1600,4,29800,1000,4
+Li_2021,Li_2021_001,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,7.31,0.16,3,7.12,0.1,3
+Li_2021,Li_2021_002,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,7.25,0.09,3,7.36,0.26,3
+Li_2021,Li_2021_003,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,8,1.04,3,7.55,0.07,3
+Li_2021,Li_2021_004,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,8.43,0.42,3,8.22,0.45,3
+Li_2021,Li_2021_005,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,7.66,0.14,3,7.28,0.47,3
+Li_2021,Li_2021_006,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,7.78,0.36,3,7.75,0.1,3
+Li_2021,Li_2021_007,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,7.35,0.36,3,7.24,0.23,3
+Li_2021,Li_2021_008,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,7.38,0.16,3,7.31,0.17,3
+Li_2021,Li_2021_009,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,8.26,0.48,3,7.48,0.19,3
+Li_2021,Li_2021_010,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,8.42,0.43,3,8.44,0.17,3
+Li_2021,Li_2021_011,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,8.25,0.48,3,7.49,0.1,3
+Li_2021,Li_2021_012,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,7.99,0.4,3,7.81,0.24,3
+Li_2021,Li_2021_037,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,18.12,3.14,3,17.5,0.43,3
+Li_2021,Li_2021_038,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,16.8,1.96,3,11.74,0.19,3
+Li_2021,Li_2021_039,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,78.83,16.51,3,35.05,7.78,3
+Li_2021,Li_2021_040,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,66.64,6.36,3,70.37,14.31,3
+Li_2021,Li_2021_041,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,48.83,16.51,3,26.13,2.55,3
+Li_2021,Li_2021_042,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,45.38,3.59,3,48.35,5.02,3
+Li_2021,Li_2021_043,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,11.38,3.08,3,16.71,3.19,3
+Li_2021,Li_2021_044,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,9.39,1.14,3,9.65,0.92,3
+Li_2021,Li_2021_045,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,36.52,9.02,3,22.17,2.79,3
+Li_2021,Li_2021_046,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,41.96,12.02,3,34.56,5.72,3
+Li_2021,Li_2021_047,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,20.53,9.02,3,14.64,4.49,3
+Li_2021,Li_2021_048,Alpine meadow,N,Concentration,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,36.5,9.56,3,36.06,5.39,3
+Li_2021,Li_2021_049,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,18.5,3.38,3,7.57,3.31,3
+Li_2021,Li_2021_050,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,21.76,3.27,3,21.62,2.67,3
+Li_2021,Li_2021_051,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,9.57,3.08,3,4.97,1.47,3
+Li_2021,Li_2021_052,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,9.09,0.31,3,5.77,2.3,3
+Li_2021,Li_2021_053,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,26.57,3.08,3,8.96,3.65,3
+Li_2021,Li_2021_054,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,36.73,4.92,3,31.7,11.07,3
+Li_2021,Li_2021_055,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,8.72,0.97,3,7.18,2.3,3
+Li_2021,Li_2021_056,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,12.89,4.23,3,13.29,2.36,3
+Li_2021,Li_2021_057,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,11.16,1.21,3,4.94,1.68,3
+Li_2021,Li_2021_058,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,8.87,1.7,3,8.01,2.79,3
+Li_2021,Li_2021_059,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,12.66,1.21,3,11.09,6.34,3
+Li_2021,Li_2021_060,Alpine meadow,N,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,13.22,2.89,3,13.79,2.36,3
+Li_2021,Li_2021_146,Alpine meadow,N,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,1.1,0.07,3,1.18,0.07,3
+Li_2021,Li_2021_148,Alpine meadow,N,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,1.22,0.07,3,1.32,0.07,3
+Li_2021,Li_2021_150,Alpine meadow,N,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,1.28,0.07,3,1.2,0.07,3
+Li_2021,Li_2021_157,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3150,210,3,2750,210,3
+Li_2021,Li_2021_158,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3850,210,3,3650,210,3
+Li_2021,Li_2021_159,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3600,280,3,3450,280,3
+Li_2021,Li_2021_160,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,4150,280,3,4850,310,3
+Li_2021,Li_2021_161,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3650,210,3,3200,210,3
+Li_2021,Li_2021_162,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,4200,210,3,3750,210,3
+Li_2021,Li_2021_163,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,2800,170,3,2400,170,3
+Li_2021,Li_2021_164,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,2600,170,3,2900,170,3
+Li_2021,Li_2021_165,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3250,210,3,3000,210,3
+Li_2021,Li_2021_166,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3550,260,3,4000,280,3
+Li_2021,Li_2021_167,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3050,170,3,2700,170,3
+Li_2021,Li_2021_168,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3000,210,3,3200,210,3
+Li_2021,Li_2021_169,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,36000,2600,3,33000,2600,3
+Li_2021,Li_2021_170,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,55000,3460,3,57000,6060,3
+Li_2021,Li_2021_171,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,49000,2420,3,41000,2250,3
+Li_2021,Li_2021_172,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,52000,2600,3,64000,3460,3
+Li_2021,Li_2021_173,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,37000,1730,3,35000,1730,3
+Li_2021,Li_2021_174,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,63000,2080,3,57000,1730,3
+Li_2021,Li_2021_175,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,33000,2600,3,30000,2080,3
+Li_2021,Li_2021_176,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,36000,3460,3,37000,2600,3
+Li_2021,Li_2021_177,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,35000,2080,3,30000,1730,3
+Li_2021,Li_2021_178,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,42000,2600,3,36000,1730,3
+Li_2021,Li_2021_179,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,36000,1730,3,30000,1730,3
+Li_2021,Li_2021_180,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,44000,3460,3,44000,3120,3
+Zi_2022,Zi_2022_001,Alpine meadow,N,Biomass,Plant biomass,Plant biomass,g dry mass m^-2,400,77.9423,3,430,95.2628,3
+Zi_2022,Zi_2022_002,Alpine meadow,N,Biomass,Plant biomass,Plant biomass,g dry mass m^-2,555,285.7884,3,430,95.2628,3
+Zi_2022,Zi_2022_003,Alpine meadow,N,Biomass,Plant biomass,Plant biomass,g dry mass m^-2,505,147.2243,3,430,95.2628,3
+Zi_2022,Zi_2022_004,Alpine meadow,P,Biomass,Plant biomass,Plant biomass,g dry mass m^-2,455,129.9038,3,430,95.2628,3
+Zi_2022,Zi_2022_005,Alpine meadow,P,Biomass,Plant biomass,Plant biomass,g dry mass m^-2,585,112.5833,3,430,95.2628,3
+Zi_2022,Zi_2022_006,Alpine meadow,P,Biomass,Plant biomass,Plant biomass,g dry mass m^-2,575,95.2628,3,430,95.2628,3
+Zi_2022,Zi_2022_013,Alpine meadow,N,Biomass,Forb aboveground biomass,Plant biomass,g dry mass m^-2,200,69.282,3,170,69.282,3
+Zi_2022,Zi_2022_014,Alpine meadow,N,Biomass,Forb aboveground biomass,Plant biomass,g dry mass m^-2,150,31.1769,3,170,69.282,3
+Zi_2022,Zi_2022_015,Alpine meadow,N,Biomass,Forb aboveground biomass,Plant biomass,g dry mass m^-2,130,51.9615,3,170,69.282,3
+Zi_2022,Zi_2022_016,Alpine meadow,P,Biomass,Forb aboveground biomass,Plant biomass,g dry mass m^-2,150,60.6218,3,170,69.282,3
+Zi_2022,Zi_2022_017,Alpine meadow,P,Biomass,Forb aboveground biomass,Plant biomass,g dry mass m^-2,205,69.282,3,170,69.282,3
+Zi_2022,Zi_2022_018,Alpine meadow,P,Biomass,Forb aboveground biomass,Plant biomass,g dry mass m^-2,240,51.9615,3,170,69.282,3
+Zi_2022,Zi_2022_019,Alpine meadow,N,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,115,43.3013,3,170,60.6218,3
+Zi_2022,Zi_2022_020,Alpine meadow,N,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,305,60.6218,3,170,60.6218,3
+Zi_2022,Zi_2022_021,Alpine meadow,N,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,345,43.3013,3,170,60.6218,3
+Zi_2022,Zi_2022_022,Alpine meadow,P,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,145,60.6218,3,170,60.6218,3
+Zi_2022,Zi_2022_023,Alpine meadow,P,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,160,60.6218,3,170,60.6218,3
+Zi_2022,Zi_2022_024,Alpine meadow,P,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,185,60.6218,3,170,60.6218,3
+Zi_2022,Zi_2022_032,Alpine meadow,N,Biomass,Sedge biomass,Plant biomass,g dry mass m^-2,155,43.3013,3,120,43.3013,3
+Zi_2022,Zi_2022_033,Alpine meadow,N,Biomass,Sedge biomass,Plant biomass,g dry mass m^-2,145,51.9615,3,120,43.3013,3
+Zi_2022,Zi_2022_034,Alpine meadow,P,Biomass,Sedge biomass,Plant biomass,g dry mass m^-2,120,43.3013,3,120,43.3013,3
+Zi_2022,Zi_2022_035,Alpine meadow,P,Biomass,Sedge biomass,Plant biomass,g dry mass m^-2,120,43.3013,3,120,43.3013,3
+Zi_2022,Zi_2022_038,Alpine meadow,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,135,25.9808,3,70,13.8564,3
+Zi_2022,Zi_2022_040,Alpine meadow,P,Biomass,Root biomass,Plant biomass,g dry mass m^-2,110,17.3205,3,70,13.8564,3
+Zi_2022,Zi_2022_041,Alpine meadow,P,Biomass,Root biomass,Plant biomass,g dry mass m^-2,110,20.7846,3,70,13.8564,3
+Zi_2022,Zi_2022_042,Alpine meadow,P,Biomass,Root biomass,Plant biomass,g dry mass m^-2,140,20.7846,3,70,13.8564,3
+Zi_2022,Zi_2022_043,Alpine meadow,N,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,40,1.7321,3,80,3.4641,3
+Zi_2022,Zi_2022_044,Alpine meadow,N,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,36,1.7321,3,80,3.4641,3
+Zi_2022,Zi_2022_045,Alpine meadow,N,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,58,5.1962,3,80,3.4641,3
+Zi_2022,Zi_2022_046,Alpine meadow,P,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,46,12.1244,3,80,3.4641,3
+Zi_2022,Zi_2022_047,Alpine meadow,P,Biomass,Total microbial biomass,Microbial biomass,nmol PLFA g^-1 dry soil,54,1.7321,3,80,3.4641,3
+Zi_2022,Zi_2022_061,Alpine meadow,N,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,4.2,0.3464,3,9.5,5.1962,3
+Zi_2022,Zi_2022_062,Alpine meadow,N,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,6.3,3.4641,3,9.5,5.1962,3
+Zi_2022,Zi_2022_063,Alpine meadow,N,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,5.2,0.5196,3,9.5,5.1962,3
+Zi_2022,Zi_2022_064,Alpine meadow,P,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,6,1.7321,3,9.5,5.1962,3
+Zi_2022,Zi_2022_065,Alpine meadow,P,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,8.8,2.5981,3,9.5,5.1962,3
+Zi_2022,Zi_2022_066,Alpine meadow,P,Biomass,Fungal biomass,Microbial biomass,nmol PLFA g^-1 dry soil,21.5,1.7321,3,9.5,5.1962,3
+Wang_2025,Wang_2025_026,Alpine meadow,N,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,243,13.86,3,245,17.32,3
+Wang_2025,Wang_2025_027,Alpine meadow,N,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,338,12.12,3,245,17.32,3
+Wang_2025,Wang_2025_028,Alpine meadow,N,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,302,13.86,3,245,17.32,3
+Wang_2025,Wang_2025_029,Alpine meadow,N,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,255,15.59,3,245,17.32,3
+Wang_2025,Wang_2025_030,Alpine meadow,N,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,192,22.52,3,245,17.32,3
+Wang_2025,Wang_2025_031,Alpine meadow,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,600,60.62,3,560,51.96,3
+Wang_2025,Wang_2025_032,Alpine meadow,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,550,34.64,3,560,51.96,3
+Wang_2025,Wang_2025_033,Alpine meadow,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,450,34.64,3,560,51.96,3
+Wang_2025,Wang_2025_034,Alpine meadow,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,455,60.62,3,560,51.96,3
+Wang_2025,Wang_2025_035,Alpine meadow,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,355,43.3,3,560,51.96,3
+Jiang_2018,Jiang_2018_004,Alpine meadow,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,600,244.95,6,400,244.95,6
+Jiang_2018,Jiang_2018_005,Alpine meadow,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,600,244.95,6,400,244.95,6
+Jiang_2018,Jiang_2018_006,Alpine meadow,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,600,244.95,6,400,244.95,6
+Jiang_2018,Jiang_2018_007,Alpine meadow,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,2200,489.9,6,2400,979.8,6
+Jiang_2018,Jiang_2018_008,Alpine meadow,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,2400,244.95,6,2400,979.8,6
+Jiang_2018,Jiang_2018_009,Alpine meadow,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,1900,244.95,6,2400,979.8,6
+Peng_2017,Peng_2017_015,Alpine steppe,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,124.5,29.96,5,83.8,9.62,5
+Peng_2017,Peng_2017_016,Alpine steppe,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,113.5,48.08,5,83.8,9.62,5
+Peng_2017,Peng_2017_017,Alpine steppe,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,130.9,34.21,5,83.8,9.62,5
+Peng_2017,Peng_2017_018,Alpine steppe,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,153,34.88,5,83.8,9.62,5
+Peng_2017,Peng_2017_019,Alpine steppe,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,122.4,23.03,5,83.8,9.62,5
+Peng_2017,Peng_2017_020,Alpine steppe,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,127.9,23.48,5,83.8,9.62,5
+Peng_2017,Peng_2017_021,Alpine steppe,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,139.3,21.47,5,83.8,9.62,5
+Peng_2017,Peng_2017_022,Alpine steppe,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,111.1,20.12,5,82.1,26.61,5
+Peng_2017,Peng_2017_023,Alpine steppe,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,106.4,15.65,5,82.1,26.61,5
+Peng_2017,Peng_2017_024,Alpine steppe,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,119.4,35.55,5,82.1,26.61,5
+Peng_2017,Peng_2017_025,Alpine steppe,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,132,54.11,5,82.1,26.61,5
+Peng_2017,Peng_2017_026,Alpine steppe,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,122.6,24.82,5,82.1,26.61,5
+Peng_2017,Peng_2017_027,Alpine steppe,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,103.6,11.4,5,82.1,26.61,5
+Peng_2017,Peng_2017_028,Alpine steppe,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,120,20.12,5,82.1,26.61,5
+Peng_2017,Peng_2017_085,Alpine steppe,N,Index,Soil pH,Soil pH,pH units,9.2,0.13,5,8.9,0.22,5
+Peng_2017,Peng_2017_086,Alpine steppe,N,Index,Soil pH,Soil pH,pH units,9.2,0.18,5,8.9,0.22,5
+Peng_2017,Peng_2017_087,Alpine steppe,N,Index,Soil pH,Soil pH,pH units,9.1,0.16,5,8.9,0.22,5
+Peng_2017,Peng_2017_088,Alpine steppe,N,Index,Soil pH,Soil pH,pH units,9.1,0.18,5,8.9,0.22,5
+Peng_2017,Peng_2017_089,Alpine steppe,N,Index,Soil pH,Soil pH,pH units,9.1,0.16,5,8.9,0.22,5
+Peng_2017,Peng_2017_090,Alpine steppe,N,Index,Soil pH,Soil pH,pH units,9,0.07,5,8.9,0.22,5
+Peng_2017,Peng_2017_091,Alpine steppe,N,Index,Soil pH,Soil pH,pH units,9.1,0.22,5,8.9,0.22,5
+Peng_2017,Peng_2017_092,Alpine steppe,N,Index,Soil pH,Soil pH,pH units,9.1,0.13,5,9,0.16,5
+Peng_2017,Peng_2017_093,Alpine steppe,N,Index,Soil pH,Soil pH,pH units,9,0.07,5,9,0.16,5
+Peng_2017,Peng_2017_094,Alpine steppe,N,Index,Soil pH,Soil pH,pH units,9,0.11,5,9,0.16,5
+Peng_2017,Peng_2017_095,Alpine steppe,N,Index,Soil pH,Soil pH,pH units,8.9,0.07,5,9,0.16,5
+Peng_2017,Peng_2017_096,Alpine steppe,N,Index,Soil pH,Soil pH,pH units,9,0.09,5,9,0.16,5
+Peng_2017,Peng_2017_097,Alpine steppe,N,Index,Soil pH,Soil pH,pH units,8.8,0.09,5,9,0.16,5
+Peng_2017,Peng_2017_098,Alpine steppe,N,Index,Soil pH,Soil pH,pH units,8.8,0.11,5,9,0.16,5
+Cheng_2022,Cheng_2022_001,Alpine meadow,N,Biomass,Root biomass,Plant biomass,g dry mass m^-2,465,122.98,5,215,55.9,5
+Cheng_2022,Cheng_2022_002,Alpine meadow,P,Biomass,Root biomass,Plant biomass,g dry mass m^-2,240,89.44,5,215,55.9,5
+Cheng_2022,Cheng_2022_003,Alpine meadow,NP,Biomass,Root biomass,Plant biomass,g dry mass m^-2,485,122.98,5,215,55.9,5
+Cheng_2022,Cheng_2022_013,Alpine meadow,N,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,38000,1120,5,33500,2240,5
+Cheng_2022,Cheng_2022_014,Alpine meadow,P,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,32500,2240,5,33500,2240,5
+Cheng_2022,Cheng_2022_015,Alpine meadow,NP,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,35500,1120,5,33500,2240,5
+Cheng_2022,Cheng_2022_019,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,121,22.36,5,131,11.18,5
+Cheng_2022,Cheng_2022_020,Alpine meadow,P,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,162,40.25,5,131,11.18,5
+Cheng_2022,Cheng_2022_021,Alpine meadow,NP,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,146,15.65,5,131,11.18,5
+Cheng_2022,Cheng_2022_022,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,25.5,3.35,5,19.5,4.47,5
+Cheng_2022,Cheng_2022_023,Alpine meadow,P,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,14,2.24,5,19.5,4.47,5
+Cheng_2022,Cheng_2022_024,Alpine meadow,NP,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,26,4.47,5,19.5,4.47,5
+Cheng_2022,Cheng_2022_025,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,11200,670,5,8900,670,5
+Cheng_2022,Cheng_2022_026,Alpine meadow,P,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,11000,1790,5,8900,670,5
+Cheng_2022,Cheng_2022_027,Alpine meadow,NP,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,11500,1120,5,8900,670,5
+Cheng_2022,Cheng_2022_028,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3.5,0.11,5,3.45,0.11,5
+Cheng_2022,Cheng_2022_029,Alpine meadow,P,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3.9,0.45,5,3.45,0.11,5
+Cheng_2022,Cheng_2022_030,Alpine meadow,NP,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,2.85,0.34,5,3.45,0.11,5
+Cheng_2022,Cheng_2022_037,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,6.87,0.09,5,7.3,0.22,5
+Cheng_2022,Cheng_2022_038,Alpine meadow,P,Index,Soil pH,Soil pH,pH units,6.93,0.11,5,7.3,0.22,5
+Cheng_2022,Cheng_2022_039,Alpine meadow,NP,Index,Soil pH,Soil pH,pH units,6.9,0.09,5,7.3,0.22,5
+Chen_et_al_2025,Chen_et_al_2025_001,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,5.45,0.24,4,5.92,0.02,4
+Chen_et_al_2025,Chen_et_al_2025_004,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,2650,140,4,2740,400,4
+Chen_et_al_2025,Chen_et_al_2025_005,Alpine meadow,N,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,24.68,1.4,4,19.81,8.8,4
+Chen_et_al_2025,Chen_et_al_2025_010,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,5.63,0.02,4,5.92,0.02,4
+Chen_et_al_2025,Chen_et_al_2025_013,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3270,200,4,2740,400,4
+Chen_et_al_2025,Chen_et_al_2025_014,Alpine meadow,N,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,29.09,0.8,4,19.81,8.8,4
+Chen_et_al_2025,Chen_et_al_2025_019,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,4.93,0.06,4,5.92,0.02,4
+Chen_et_al_2025,Chen_et_al_2025_022,Alpine meadow,N,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,2490,600,4,2740,400,4
+Chen_et_al_2025,Chen_et_al_2025_023,Alpine meadow,N,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,29.81,4.8,4,19.81,8.8,4
+Chen_et_al_2025,Chen_et_al_2025_032,Alpine meadow,N,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,44.18,8.4,4,9.37,2.6,4
+Chen_et_al_2025,Chen_et_al_2025_037,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,8.02,0.06,4,7.54,0.8,4
+Chen_et_al_2025,Chen_et_al_2025_041,Alpine meadow,N,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,44.06,9.6,4,9.37,2.6,4
+Chen_et_al_2025,Chen_et_al_2025_046,Alpine meadow,N,Index,Soil pH,Soil pH,pH units,7.91,0.14,4,7.54,0.8,4
+Chen_et_al_2025,Chen_et_al_2025_050,Alpine meadow,N,Concentration,Soil available nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,81.36,2.4,4,9.37,2.6,4
+Wang_2022,Wang_2022_001,Alpine meadow,NP,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,16,4,4,19,4.6,4
+Wang_2022,Wang_2022_002,Alpine meadow,NP,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,39,12,4,19,4.6,4
+Wang_2022,Wang_2022_003,Alpine meadow,NP,Concentration,Soil nitrate nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,40,10,4,19,4.6,4
+Wang_2022,Wang_2022_004,Alpine meadow,NP,Mean,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,1.48,0.2,4,1.6,0.5,4
+Wang_2022,Wang_2022_005,Alpine meadow,NP,Mean,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,1.9,0.7,4,1.6,0.5,4
+Wang_2022,Wang_2022_006,Alpine meadow,NP,Mean,Soil ammonium nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,1.72,0.48,4,1.6,0.5,4
+Wang_2022,Wang_2022_010,Alpine meadow,NP,Index,Soil pH,Soil pH,pH units,7.48,0.12,4,7.55,0.16,4
+Wang_2022,Wang_2022_011,Alpine meadow,NP,Index,Soil pH,Soil pH,pH units,7.4,0.2,4,7.55,0.16,4
+Wang_2022,Wang_2022_012,Alpine meadow,NP,Index,Soil pH,Soil pH,pH units,6.55,0.16,4,7.55,0.16,4
+Wang_2022,Wang_2022_013,Alpine meadow,NP,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,33000,2200,4,30200,1600,4
+Wang_2022,Wang_2022_014,Alpine meadow,NP,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,31200,1600,4,30200,1600,4
+Wang_2022,Wang_2022_015,Alpine meadow,NP,Concentration,Soil organic carbon,Soil carbon pool,mg C kg^-1 dry soil,31000,1400,4,30200,1600,4
+Wang_2022,Wang_2022_016,Alpine meadow,NP,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3180,120,4,3050,160,4
+Wang_2022,Wang_2022_017,Alpine meadow,NP,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3360,200,4,3050,160,4
+Wang_2022,Wang_2022_018,Alpine meadow,NP,Concentration,Soil total nitrogen,Soil nitrogen pool,mg N kg^-1 dry soil,3080,140,4,3050,160,4
+Wang_2022,Wang_2022_019,Alpine meadow,NP,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,220,40,4,190,36,4
+Wang_2022,Wang_2022_020,Alpine meadow,NP,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,380,56,4,190,36,4
+Wang_2022,Wang_2022_021,Alpine meadow,NP,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,440,40,4,190,36,4
+Wang_2022,Wang_2022_022,Alpine meadow,NP,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,165,50,4,60,36,4
+Wang_2022,Wang_2022_023,Alpine meadow,NP,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,370,76,4,60,36,4
+Wang_2022,Wang_2022_024,Alpine meadow,NP,Biomass,Aboveground plant biomass,Plant biomass,g dry mass m^-2,445,48,4,60,36,4
